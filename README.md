@@ -3,7 +3,7 @@
 ![IMG_1316](https://github.com/gwangyu-lee/2024-Multimedia-Programming/assets/79373845/0600ebf6-aa39-4e27-9fe0-21305ac04ae4)
 
 Spring 2024\
-MARTE Lab, Department of Multimedia, Dongguk University, Seoul\
+MARTE Lab. Department of Multimedia, Dongguk University, Seoul\
 Lecturer: Gwangyu Lee
 
 ## Books
